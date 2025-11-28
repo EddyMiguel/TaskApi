@@ -1,0 +1,6 @@
+﻿# Archivos y directorios de Visual Studio (específicos de la máquina)
+.vs/
+
+# Directorios generados por .NET/C#
+[Bb]in/
+[Oo]bj/
